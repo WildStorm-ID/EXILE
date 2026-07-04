@@ -182,8 +182,9 @@ func enter_stun_mode() -> void:
 	sprite.play("stun")
 	status_changed.emit(_status_text(), hit_count, in_smoke)
 
-func reset_status() -> void:
-	hit_count = 0
+func reset_status(reset_hit_count: bool = true) -> void:
+	if reset_hit_count:
+		hit_count = 0
 	invulnerable = false
 	in_smoke = false
 	_smoke_sources = 0
@@ -194,7 +195,7 @@ func reset_status() -> void:
 	status_changed.emit(_status_text(), hit_count, in_smoke)
 
 func reset_for_level(newposition: Vector2) -> void:
-	reset_status()
+	reset_status(false)
 	controls_enabled = true
 	velocity = Vector2.ZERO
 	global_position = newposition
