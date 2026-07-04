@@ -5,11 +5,11 @@ signal next_level_requested
 signal pause_requested
 signal resume_requested
 
-const MAX_STATUS_HITS := 3
+const MAX_STATUS_HITS := 5
 const MAIN_MENU_SCENE := "res://scenes/UI/MainMenu.tscn"
 const UI_CLICK := preload("res://assets/audio/ui_click.wav")
-const PAUSE_ICON := preload("res://assets/sprites/ui/icon_pause.svg")
-const PLAY_ICON := preload("res://assets/sprites/ui/icon_play.svg")
+const PAUSE_ICON := preload("res://assets/sprites/ui/icon_pause.png")
+const PLAY_ICON := preload("res://assets/sprites/ui/icon_play.png")
 
 @onready var score_label: Label = $Root/TopBar/ScoreBox/ScoreLabel
 @onready var health_fill: ColorRect = $Root/TopBar/HealthBar/Fill

@@ -41,7 +41,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("15_fly_3")
 }],
-"loop": true,
+"loop": false,
 "name": &"fly",
 "speed": 8.0
 }, {
@@ -150,10 +150,8 @@ script = ExtResource("1_player_script")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2055498269]
 sprite_frames = SubResource("SpriteFrames_player")
-animation = &"powerup_swim"
+animation = &"fly"
 autoplay = "idle"
-frame = 1
-frame_progress = 1.0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=667681312]
 position = Vector2(6.5, 13)

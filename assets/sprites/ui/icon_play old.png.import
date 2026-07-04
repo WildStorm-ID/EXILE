@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://infmx2vip5qt"
-path="res://.godot/imported/icon_play.svg-5be4415535c96ee0d560af594df75323.ctex"
+uid="uid://cb3sh12x11hd8"
+path="res://.godot/imported/icon_play old.png-3e98e039e356baf0edf2aad3038366ef.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/ui/icon_play.svg"
-dest_files=["res://.godot/imported/icon_play.svg-5be4415535c96ee0d560af594df75323.ctex"]
+source_file="res://assets/sprites/ui/icon_play old.png"
+dest_files=["res://.godot/imported/icon_play old.png-3e98e039e356baf0edf2aad3038366ef.ctex"]
 
 [params]
 
@@ -38,6 +38,3 @@ process/hdr_as_srgb=false
 process/hdr_clamp_exposure=false
 process/size_limit=0
 detect_3d/compress_to=1
-svg/scale=1.0
-editor/scale_with_editor_scale=false
-editor/convert_colors_with_editor_theme=false

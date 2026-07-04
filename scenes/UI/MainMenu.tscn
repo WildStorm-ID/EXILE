@@ -148,8 +148,7 @@ custom_minimum_size = Vector2(300, 0)
 layout_mode = 2
 theme_override_colors/font_color = Color(0.79, 0.96, 0.91, 1)
 theme_override_font_sizes/font_size = 18
-text = "The Last Standing Finzo 
-Dari Sungai Brantas"
+text = "Finzo Final Destination"
 horizontal_alignment = 1
 autowrap_mode = 3
 
@@ -163,7 +162,7 @@ color = Color(0.72, 0.95, 0.84, 0.48)
 custom_minimum_size = Vector2(300, 0)
 layout_mode = 2
 theme_override_colors/font_color = Color(0.72, 0.84, 0.78, 1)
-text = "Tinggalkan polusi limbah karya manusia. Cari air bebas sebelum tubuhmu menyerah."
+text = "Pencemaran lingkungan tidak memberimu pilihan selain melarikan diri sebelum tubuhmu menyerah."
 horizontal_alignment = 1
 autowrap_mode = 3
 
@@ -179,7 +178,7 @@ theme_override_font_sizes/font_size = 21
 theme_override_styles/normal = SubResource("StyleBoxFlat_button")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_button_hover")
 theme_override_styles/hover = SubResource("StyleBoxFlat_button_hover")
-text = "Mulai Pelarian"
+text = "Mulai"
 
 [node name="CreditsButton" type="Button" parent="MenuLayer/Root/MenuPanel/MarginContainer/VBoxContainer" unique_id=1871710555]
 custom_minimum_size = Vector2(250, 40)
@@ -190,7 +189,7 @@ theme_override_font_sizes/font_size = 21
 theme_override_styles/normal = SubResource("StyleBoxFlat_button")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_button_hover")
 theme_override_styles/hover = SubResource("StyleBoxFlat_button_hover")
-text = "Credits"
+text = "Kredit"
 
 [node name="ExitButton" type="Button" parent="MenuLayer/Root/MenuPanel/MarginContainer/VBoxContainer" unique_id=1522431330]
 custom_minimum_size = Vector2(250, 40)
@@ -293,9 +292,8 @@ size_flags_vertical = 3
 theme_override_colors/font_color = Color(0.79, 0.96, 0.91, 1)
 theme_override_font_sizes/font_size = 16
 text = "[ SPRITES ]
-Finzo flyingfish animation
-Hazard objects
-Powerup items
+Finzo Flying Fish
+Hazard and Powerup Objects
 
 [ AUDIO ]
 UI Click — YUSUF_SFX (Pixabay)
@@ -315,4 +313,4 @@ theme_override_font_sizes/font_size = 20
 theme_override_styles/normal = SubResource("StyleBoxFlat_button")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_button_hover")
 theme_override_styles/hover = SubResource("StyleBoxFlat_button_hover")
-text = "Kembali"
+text = "Tutup"

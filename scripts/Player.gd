@@ -10,7 +10,7 @@ signal healed(hit_count: int)
 signal speed_boost_changed(active: bool)
 
 @export var waterline_y := 300.0
-@export var max_hits := 3
+@export var max_hits := 5
 @export var swim_speed := 245.0
 @export var swim_vertical_speed := 210.0
 @export var air_horizontal_speed := 285.0
