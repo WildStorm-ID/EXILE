@@ -48,6 +48,7 @@ var _powerup_animation_token := 0
 
 func _ready() -> void:
 	_ensure_input_actions()
+	camera.top_level = true
 	_camera_center_x = global_position.x + camera_forward_offset
 	_update_camera_anchor()
 	_last_in_water = _is_in_water()
