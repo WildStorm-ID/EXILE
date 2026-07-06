@@ -51,6 +51,7 @@ func _ready() -> void:
 	camera.top_level = true
 	_camera_center_x = global_position.x + camera_forward_offset
 	_update_camera_anchor()
+	camera.reset_smoothing()
 	_last_in_water = _is_in_water()
 	sprite.play("idle")
 	status_changed.emit(_status_text(), hit_count, in_smoke)
@@ -202,6 +203,7 @@ func reset_for_level(newposition: Vector2) -> void:
 	global_position = newposition
 	_camera_center_x = global_position.x + camera_forward_offset
 	_update_camera_anchor()
+	camera.reset_smoothing()
 	sprite.play("idle")
 
 func _play_powerup_animation() -> void:
