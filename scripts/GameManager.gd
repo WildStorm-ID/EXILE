@@ -6,6 +6,8 @@ signal speed_changed(speed_multiplier: float)
 signal game_over(final_score: int)
 signal freedom_reached(final_score: int)
 
+const OUTRO_SCENE := "res://scenes/Cutscenes/OutroCutscene.tscn"
+
 @export var pixels_per_meter := 10.0
 @export var speed_step_distance := 500
 @export var level_start_distance := 1000
@@ -164,6 +166,10 @@ func _trigger_freedom() -> void:
 	var tween := create_tween().set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_OUT)
 	tween.tween_property(player, "global_position", player.global_position + Vector2(760.0, -80.0), 3.0)
 	await tween.finished
+	if current_target_distance >= freedom_distance:
+		await get_tree().create_timer(0.45).timeout
+		get_tree().change_scene_to_file(OUTRO_SCENE)
+		return
 	hud.show_win_screen(score_meters, current_level, current_target_distance, current_target_distance < freedom_distance)
 
 func _on_next_level_requested() -> void:

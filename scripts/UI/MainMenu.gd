@@ -1,6 +1,6 @@
 extends Node2D
 
-const WORLD_SCENE := "res://scenes/World.tscn"
+const INTRO_SCENE := "res://scenes/Cutscenes/IntroCutscene.tscn"
 const UI_CLICK := preload("res://assets/audio/ui_click.wav")
 const MAIN_MENU_BGM := preload("res://assets/audio/bgm_mainmenu.ogg")
 const IDLE_FRAMES := [
@@ -50,7 +50,7 @@ func _unhandled_input(event: InputEvent) -> void:
 func _on_start_pressed() -> void:
 	_play_click()
 	await get_tree().create_timer(0.25).timeout
-	get_tree().change_scene_to_file(WORLD_SCENE)
+	get_tree().change_scene_to_file(INTRO_SCENE)
 
 func _on_credits_pressed() -> void:
 	_play_click()
