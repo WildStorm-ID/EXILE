@@ -1,7 +1,7 @@
 extends Node2D
 
 const WORLD_SCENE := "res://scenes/World.tscn"
-const BGM := preload("res://assets/audio/bgm_gameplay.ogg")
+#const BGM := preload("res://assets/audio/bgm_gameplay.ogg")
 const SPLASH_SFX := preload("res://assets/audio/splash.wav")
 const SWIM_FRAMES := [
 	preload("res://assets/sprites/player/flying_fish/swim_0.png"),
@@ -74,7 +74,7 @@ func _draw_wave_line(y: float, color: Color, width: float) -> void:
 
 func _setup_audio() -> void:
 	_bgm = AudioStreamPlayer.new()
-	_bgm.stream = BGM
+	#_bgm.stream = BGM
 	_bgm.volume_db = -14.0
 	add_child(_bgm)
 	_bgm.play()

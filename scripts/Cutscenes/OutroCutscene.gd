@@ -1,12 +1,21 @@
 extends Node2D
 
 const MAIN_MENU_SCENE := "res://scenes/UI/MainMenu.tscn"
-const BGM := preload("res://assets/audio/bgm_mainmenu.ogg")
-const FLY_FRAMES := [
-	preload("res://assets/sprites/player/flying_fish/fly_0.png"),
-	preload("res://assets/sprites/player/flying_fish/fly_1.png"),
-	preload("res://assets/sprites/player/flying_fish/fly_2.png"),
-	preload("res://assets/sprites/player/flying_fish/fly_3.png"),
+#const BGM := preload("res://assets/audio/bgm_mainmenu.ogg")
+#const FLY_FRAMES := [
+	#preload("res://assets/sprites/player/flying_fish/fly_0.png"),
+	#preload("res://assets/sprites/player/flying_fish/fly_1.png"),
+	#preload("res://assets/sprites/player/flying_fish/fly_2.png"),
+	#preload("res://assets/sprites/player/flying_fish/fly_3.png"),
+#]
+
+const SWIM_FRAMES := [
+	preload("res://assets/sprites/player/flying_fish/swim_0.png"),
+	preload("res://assets/sprites/player/flying_fish/swim_1.png"),
+	preload("res://assets/sprites/player/flying_fish/swim_2.png"),
+	preload("res://assets/sprites/player/flying_fish/swim_3.png"),
+	preload("res://assets/sprites/player/flying_fish/swim_4.png"),
+	preload("res://assets/sprites/player/flying_fish/swim_5.png"),
 ]
 
 @export var cutscene_duration := 7.5
@@ -64,22 +73,22 @@ func _draw() -> void:
 
 func _setup_audio() -> void:
 	_bgm = AudioStreamPlayer.new()
-	_bgm.stream = BGM
+	#_bgm.stream = BGM
 	_bgm.volume_db = -11.0
 	add_child(_bgm)
 	_bgm.play()
 
 func _setup_fish() -> void:
 	var frames := SpriteFrames.new()
-	frames.add_animation(&"fly")
-	frames.set_animation_loop(&"fly", true)
-	frames.set_animation_speed(&"fly", 7.5)
-	for texture in FLY_FRAMES:
-		frames.add_frame(&"fly", texture)
+	frames.add_animation(&"fish")
+	frames.set_animation_loop(&"fish", true)
+	frames.set_animation_speed(&"fish", 7.5)
+	for texture in SWIM_FRAMES:
+		frames.add_frame(&"fish", texture)
 
 	_fish = AnimatedSprite2D.new()
 	_fish.sprite_frames = frames
-	_fish.animation = &"fly"
+	_fish.animation = &"fish"
 	_fish.scale = Vector2(3.4, 3.4)
 	_fish.play()
 	add_child(_fish)
